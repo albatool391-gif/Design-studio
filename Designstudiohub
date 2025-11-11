@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>استوديو التصميم والديكور</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>استوديو التصميم والديكور</h1>
+            <p class="subtitle">صمم ديكور منزلك بسهولة مع أدوات الرسم المتقدمة</p>
+        </header>
+        
+        <div class="app-content">
+            <div class="drawing-area">
+                <div class="canvas-container">
+                    <canvas id="drawingCanvas"></canvas>
+                </div>
+            </div>
+            
+            <div class="tools-panel">
+                <div class="tools-section">
+                    <h3 class="section-title">أدوات الرسم</h3>
+                    <div class="tool-buttons">
+                        <div class="tool-btn active" data-tool="brush">
+                            <span class="tool-icon">✏️</span>
+                            <span>فرشاة</span>
+                        </div>
+                        <div class="tool-btn" data-tool="line">
+                            <span class="tool-icon">📏</span>
+                            <span>خط</span>
+                        </div>
+                        <div class="tool-btn" data-tool="rectangle">
+                            <span class="tool-icon">⬜</span>
+                            <span>مستطيل</span>
+                        </div>
+                        <div class="tool-btn" data-tool="circle">
+                            <span class="tool-icon">⭕</span>
+                            <span>دائرة</span>
+                        </div>
+                        <div class="tool-btn" data-tool="eraser">
+                            <span class="tool-icon">🧽</span>
+                            <span>ممحاة</span>
+                        </div>
+                    </div>
+                    
+                    <div class="tools-section">
+                        <h3 class="section-title">اختيار اللون</h3>
+                        <div class="color-palette">
+                            <div class="color-option active" style="background-color: #000000;" data-color="#000000"></div>
+                            <div class="color-option" style="background-color: #ff0000;" data-color="#ff0000"></div>
+                            <div class="color-option" style="background-color: #0000ff;" data-color="#0000ff"></div>
+                            <div class="color-option" style="background-color: #008000;" data-color="#008000"></div>
+                            <div class="color-option" style="background-color: #ffff00;" data-color="#ffff00"></div>
+                            <div class="color-option" style="background-color: #ffa500;" data-color="#ffa500"></div>
+                            <div class="color-option" style="background-color: #800080;" data-color="#800080"></div>
+                            <div class="color-option" style="background-color: #ffffff; border: 1px solid #ccc;" data-color="#ffffff"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="tools-section">
+                        <h3 class="section-title">سمك الفرشاة</h3>
+                        <input type="range" min="1" max="20" value="5" class="brush-size" id="brushSize">
+                        <div id="brushSizeValue">5px</div>
+                    </div>
+                </div>
+                
+                <div class="tools-section">
+                    <h3 class="section-title">عناصر الديكور</h3>
+                    <div class="decor-elements">
+                        <div class="decor-item" data-decor="sofa">
+                            <span class="decor-icon">🛋️</span>
+                        </div>
+                        <div class="decor-item" data-decor="table">
+                            <span class="decor-icon">🛏️</span>
+                        </div>
+                        <div class="decor-item" data-decor="chair">
+                            <span class="decor-icon">🪑</span>
+                        </div>
+                        <div class="decor-item" data-decor="plant">
+                            <span class="decor-icon">🌿</span>
+                        </div>
+                        <div class="decor-item" data-decor="lamp">
+                            <span class="decor-icon">💡</span>
+                        </div>
+                        <div class="decor-item" data-decor="window">
+                            <span class="decor-icon">🪟</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="action-buttons">
+                    <button class="action-btn save-btn" id="saveBtn">حفظ التصميم</button>
+                    <button class="action-btn clear-btn" id="clearBtn">مسح الكل</button>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>© 2023 استوديو التصميم والديكور - جميع الحقوق محفوظة</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
